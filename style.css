@@ -1,0 +1,37 @@
+body{
+	font-family: arial;
+	background-color: lightblue;
+	text-align: center;
+	color: white;
+}
+h1{
+	color: darkblue;
+	text-align: center;
+	margin-bottom: 30px;
+}
+img{
+	width: 150px;
+	border-radius: 50%;
+	margin: 20px;
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+ol{
+	list-style-position: inside;
+	padding: 0;
+}
+li{
+	margin: 10px;
+}
+a{
+	text-decoration: none;
+	color: white;
+	background-color: green;
+	padding: 10px 20px;
+	border-radius: 5px;
+	display: inline-block;
+	margin-top: 20px;
+}
+a:hover{
+	background-color: gray;
+	transition: 0.3s;
+}
